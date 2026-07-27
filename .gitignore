@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+
+.venv/
+venv/
+.python/
+
+.idea/
+.vscode/
+
+.DS_Store
+Thumbs.db
+
+synthetic_natural_sessions/
